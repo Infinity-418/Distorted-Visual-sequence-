@@ -10,14 +10,14 @@ This project implements a **Convolutional Recurrent Neural Network (CRNN)** trai
 
 ---
 
-## 📊 Performance Summary
+##  Performance Summary
 * **Mean Character Error Rate (CER):** `0.0016` (0.16% character error rate)
 * **Median CER:** `0.0000`
 * **Exact Match Accuracy:** `99.1%` (99.1% of test-like validation sequences predicted perfectly)
 
 ---
 
-## 📁 Repository Structure
+##  Repository Structure
 
 ```
 .
@@ -44,25 +44,9 @@ This project implements a **Convolutional Recurrent Neural Network (CRNN)** trai
 
 ---
 
-## 🛠️ Installation & Setup
 
-1. **Clone the repository:**
-   ```bash
-   git clone <your-repository-url>
-   cd Distorted2
-   ```
 
-2. **Install dependencies:**
-   It is recommended to use a virtual environment:
-   ```bash
-   python3 -m venv venv
-   source venv/bin/activate
-   pip install -r requirements.txt
-   ```
-
----
-
-## 🚀 Running the Pipeline
+##  Running the Pipeline
 
 The project codebase is modular and can be executed entirely via the command-line interface (CLI).
 
@@ -87,7 +71,7 @@ python src/predict.py --test_dir ./dataset/cig_ps/test_images --model_path ./bes
 
 ---
 
-## 📈 Analysis & Visualizations
+##  Analysis & Visualizations
 
 ### 1. Training Dataset Check
 Below are sample training captcha images showing background noise, character overlaps, and blur distortions:
@@ -106,7 +90,7 @@ A breakdown of Character Error Rate (CER) shows that 99.1% of validation sequenc
 
 ---
 
-## 🧠 Model Methodology
+##  Model Methodology
 
 * **Data Augmentations:** Image resizing to `64 x 256` followed by Random Rotation, Color Jitter, Gaussian Blur, and Random Perspective Warp to ensure sequence generalization.
 * **Feature Extraction (CNN):** 7 layers of convolutions with Batch Normalization and Max-Pooling to extract spatial feature maps.
